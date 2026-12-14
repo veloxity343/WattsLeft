@@ -79,6 +79,7 @@ See [Supported devices](docs/wiki/supported-devices.md) for what each device and
 - **Something not working?** Start with [Troubleshooting](docs/wiki/troubleshooting.md).
 - **Questions** go in [Discussions](https://github.com/veloxity343/WattsLeft/discussions).
 - **Bugs and ideas** go in [Issues](https://github.com/veloxity343/WattsLeft/issues/new/choose), where a short form asks for what's needed to help.
+- **Privacy:** nothing leaves your PC except the optional update check. [PRIVACY.md](PRIVACY.md) has the details.
 - **Security problems:** please report them privately, as described in [SECURITY.md](SECURITY.md).
 
 ## Contributing
