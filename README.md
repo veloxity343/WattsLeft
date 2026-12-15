@@ -45,6 +45,16 @@ If something isn't working, Troubleshooting is the place to start.
 
 ## Install
 
+With [winget](https://learn.microsoft.com/windows/package-manager/winget/), in a terminal:
+
+```
+winget install WattsLeft
+```
+
+Then open a new terminal and run `WattsLeft` to start it. Turn on **Start with Windows** from its tray icon, as winget doesn't add it to the Start menu.
+
+Or install it yourself:
+
 1. Download `WattsLeft-x.y.z-win-x64.zip` from [Releases](https://github.com/veloxity343/WattsLeft/releases/latest), about 16 MB. It needs nothing else installed: .NET is built in.
 2. Extract the whole zip somewhere permanent, such as `%LOCALAPPDATA%\Programs\WattsLeft`, and run `WattsLeft.exe`. Keep the files together: the exe needs the DLLs beside it.
 3. If Windows shows **"Windows protected your PC"**, choose **More info → Run anyway**. WattsLeft isn't code-signed, so Windows warns about it until it's widely downloaded.

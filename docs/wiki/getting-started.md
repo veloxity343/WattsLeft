@@ -17,6 +17,18 @@
 
 ## Installing
 
+### With winget
+
+If you use [winget](https://learn.microsoft.com/windows/package-manager/winget/), run this in a terminal:
+
+```
+winget install WattsLeft
+```
+
+Winget puts WattsLeft in its own folder, under `%LOCALAPPDATA%\Microsoft\WinGet\Packages`, and doesn't add it to the Start menu. To start it, open a **new** terminal and run `WattsLeft`. Then right-click the tray icon and tick **Start with Windows**, so you don't have to do that again. Skip to step 4 below.
+
+### By hand
+
 1. Open the [latest release](https://github.com/veloxity343/WattsLeft/releases/latest) and download `WattsLeft-x.y.z-win-x64.zip` (about 16 MB). Nothing else needs installing: .NET is built into it, so it keeps working whatever .NET versions come and go.
 2. Extract the whole zip to a folder it can stay in. `%LOCALAPPDATA%\Programs\WattsLeft` is a good choice: paste that into File Explorer's address bar to create it. Keep the files together, as `WattsLeft.exe` needs the DLLs beside it, and don't run it from inside the zip.
 3. Double-click `WattsLeft.exe`. There's no window: WattsLeft lives in the notification area, at the right-hand end of the taskbar.
@@ -51,6 +63,8 @@ With **[Check for updates](using-wattsleft.md#checking-for-updates)** on, WattsL
 2. Download the new release, delete the old files from WattsLeft's folder, and extract the new zip into the same folder. Keeping the same folder keeps the tray icon where you put it.
 3. Run it.
 
+If you installed with winget, you can update with winget instead: exit WattsLeft, then run `winget upgrade WattsLeft`. Updating from the app works too. Winget only knows about the versions it installed, though, so after updating from the app, winget may still list the old version.
+
 Your settings and battery history are kept: they're stored separately from the program (see [what's stored](devices.md#whats-stored-on-your-pc)).
 
 ## Uninstalling
@@ -62,6 +76,8 @@ To find WattsLeft's data folder first, open Settings and choose **Open folder**,
 3. Optionally, delete its data too:
    - The folder `%LOCALAPPDATA%\WattsLeft` (battery history and logs).
    - The registry key `HKEY_CURRENT_USER\Software\WattsLeft` (settings).
+
+**If you installed with winget**, do step 1, then run `winget uninstall WattsLeft` instead of step 2. Exit WattsLeft first: winget can't remove it while it's running. Winget leaves WattsLeft's folder in your `Path`, saying it can't tell whether it added it. That does no harm, but to remove it, search the Start menu for **Edit environment variables for your account**, open **Path**, and delete the line ending `veloxity343.WattsLeft_Microsoft.Winget.Source_8wekyb3d8bbwe`.
 
 ---
 
